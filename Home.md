@@ -1,0 +1,1 @@
+Thank you for using FrackyFrac! See the wiki pages for specific help.
