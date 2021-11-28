@@ -2,6 +2,15 @@ Calculates pairwise UniFrac for an input abundance table.
 
 ## Input format
 
+### Phylogenetic tree
+
+A [Newick format][nwk] tree. Can be obtained with [TrickyTree][trtr] or from an external source.
+
+[nwk]: https://en.wikipedia.org/wiki/Newick_format
+[trtr]: https://github.com/fluhus/frackyfrac/wiki/TrickyTree-(trtr)
+
+### Abundance table
+
 A whitespace-separated table (spaces or tabs). Rows are samples, columns are
 species. The first row should contain species names, which should match the
 names in the phylogenetic tree. Currently species names with spaces are not
