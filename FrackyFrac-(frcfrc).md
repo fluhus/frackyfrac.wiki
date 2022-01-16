@@ -27,16 +27,18 @@ species_A species_B species_C
 
 ## Output format
 
-One distance per line. The order is
-(1,2),(1,3)...(1,n),(2,3),(2,4)...(2,n)...(n-1,n).
-
-Example with 4 samples, the parentheses are not included in the output:
+One distance per line. The order is:
 
 ```
-0.2  (1,2)
-0.1  (1,3)
-0.9  (1,4)
-1    (2,3)
-0.3  (2,4)
-0.6  (3,4)
+(1,2), (1,3), (2,3), (1,4), (2,4), (3,4)...
+```
+
+Visually:
+
+```
+   A B C D
+A
+B  1
+C  2 3
+D  4 5 6
 ```
