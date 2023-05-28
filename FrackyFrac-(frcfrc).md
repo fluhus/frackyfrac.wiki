@@ -2,13 +2,6 @@ Calculates pairwise UniFrac for an input abundance table.
 
 ## Input format
 
-### Phylogenetic tree
-
-A [Newick format][nwk] tree. Can be obtained with [TrickyTree][trtr] or from an external source.
-
-[nwk]: https://en.wikipedia.org/wiki/Newick_format
-[trtr]: https://github.com/fluhus/frackyfrac/wiki/TrickyTree-(trtr)
-
 ### Abundance table
 
 A whitespace-separated table (spaces or tabs). Rows are samples, columns are
@@ -24,6 +17,27 @@ species_A species_B species_C
 0.1       0         0.3
 0         1.5       0.4
 ```
+
+### Sparse abundance table
+
+Similar to the regular abundance table, but with non-zero values only.
+A sparse table has no header and rows can be of different lengths.
+Each cell is of the format `species:abundance`.
+When using `frcfrc` with a sparse table, use the `-s` flag.
+
+For example (same table as previous example):
+
+```
+species_A:0.1    species_C:0.3
+species_B:1.5    species_C:0.4
+```
+
+### Phylogenetic tree
+
+A [Newick format][nwk] tree. Can be obtained with [TrickyTree][trtr] or from an external source.
+
+[nwk]: https://en.wikipedia.org/wiki/Newick_format
+[trtr]: https://github.com/fluhus/frackyfrac/wiki/TrickyTree-(trtr)
 
 ## Output format
 
