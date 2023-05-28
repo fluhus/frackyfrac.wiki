@@ -1,5 +1,10 @@
 Calculates pairwise UniFrac for an input abundance table.
 
+## Weighted / unweighted
+
+`frcfrc` calculates unweighted UniFrac by default.
+To use weighted UniFrac, add the `-w` flag.
+
 ## Input format
 
 ### Abundance table
